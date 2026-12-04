@@ -117,7 +117,7 @@ class AnnotationMarkerTest extends MediaWikiIntegrationTestCase {
 	}
 
 	// phpcs:disable Generic.Files.LineLength.TooLong
-	public function provideMarkingUp() {
+	public static function provideMarkingUp() {
 		yield [
 			'<div class="mw-parser-output"><div id="foo">bar</div></div>',
 			[],
@@ -408,7 +408,7 @@ class AnnotationMarkerTest extends MediaWikiIntegrationTestCase {
 	}
 
 	// phpcs:disable Generic.Files.LineLength.TooLong
-	public function provideUserMention() {
+	public static function provideUserMention() {
 		yield [
 			[
 				[
