@@ -422,7 +422,7 @@
 						item.attr( 'class', 'userAutocompleteDropdownItem' );
 						item.text( username );
 						item.on( 'click', function () {
-							username = username.replace( ' ', '_' );
+							username = username.replaceAll( ' ', '_' );
 							var newText = textBeforeCursor.substring( 0, atIndex + 1 ) + username + ' ';
 							event.target.value = newText + textAfterCursor;
 							event.target.selectionStart = event.target.selectionEnd = newText.length;
